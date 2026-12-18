@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAPERFOLD DUEL — Origami Card Duel: 4-Suit Counter Wheel, Combos, Readable Rival Intent, 5-Rival Campaign</title>
+<link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div class="logo">▲ PAPERFOLD <span>DUEL</span></div>
+    <div id="match-label">Origami card duel · counter wheel · combos · readable intent</div>
+    <div class="top-buttons">
+      <button id="btn-help" class="chip-btn" title="Help (P)">? HELP</button>
+      <button id="btn-mute" class="chip-btn" title="Mute (M)">♪ SOUND</button>
+      <button id="btn-restart" class="chip-btn" title="Restart campaign">↺ RESTART</button>
+    </div>
+  </header>
+
+  <main id="table">
+    <aside id="left-panel">
+      <section class="panel" id="wheel-panel">
+        <h3>COUNTER WHEEL <span>+4 / card</span></h3>
+        <div id="wheel"></div>
+      </section>
+      <section class="panel" id="season-panel">
+        <h3>SEASON</h3>
+        <div id="season"></div>
+      </section>
+      <section class="panel" id="chart-panel">
+        <h3>COMBO CHART</h3>
+        <div id="combo-chart"></div>
+        <div class="gift-list">
+          <div><b style="color:#e63b2e">▲ Crane</b> counter +2</div>
+          <div><b style="color:#0e7c86">● Koi</b> heals you</div>
+          <div><b style="color:#d98a00">◆ Maple</b> refunds ✦</div>
+          <div><b style="color:#6c3fd4">■ Wave</b> grants ward</div>
+        </div>
+      </section>
+      <section class="panel" id="campaign-panel">
+        <h3>CAMPAIGN</h3>
+        <div id="campaign-track"></div>
+      </section>
+    </aside>
+
+    <section id="arena">
+      <div id="rival-row">
+        <div id="rival-identity"></div>
+        <div id="rival-hand"></div>
+        <div id="rival-life"></div>
+      </div>
+      <div id="clash-zone">
+        <div class="played-slot" id="rival-played"></div>
+        <div id="versus">
+          <div id="power-rival" class="power-num rival">?</div>
+          <div class="vs-badge">VS</div>
+          <div id="power-player" class="power-num player">0</div>
+        </div>
+        <div class="played-slot" id="player-played"></div>
+      </div>
+      <div id="player-bar">
+        <div id="player-life"></div>
+        <div id="energy-box"></div>
+        <div id="score-box"></div>
+      </div>
+      <div id="player-hand"></div>
+      <div id="float-layer"></div>
+    </section>
+
+    <aside id="right-panel">
+      <section class="panel intent" id="intent-panel">
+        <h3>⚠ RIVAL INTENT — READ IT, COUNTER IT</h3>
+        <div id="intent"></div>
+      </section>
+      <section class="panel" id="preview-panel">
+        <h3>YOUR COMBO</h3>
+        <div id="combo-preview"></div>
+      </section>
+      <div id="action-row">
+        <button id="btn-hint" class="action-btn hint" title="Search every combo (H)">✦ HINT</button>
+        <button id="btn-undo" class="action-btn" title="Clear selection (U)">↩ UNDO</button>
+        <button id="btn-clash" class="action-btn clash" title="Clash! (Enter / Space)">⚔ CLASH!</button>
+      </div>
+      <section class="panel" id="log-panel">
+        <h3>DUEL LOG</h3>
+        <div id="log"></div>
+      </section>
+    </aside>
+  </main>
+
+  <div id="overlay" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

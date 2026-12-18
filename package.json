@@ -1,0 +1,6 @@
+{
+  "name": "paperfold-duel-card-game",
+  "private": true,
+  "type": "module",
+  "description": "PAPERFOLD DUEL — origami card duel with a 4-suit counter wheel, combos, readable rival intent and a 5-rival campaign"
+}
